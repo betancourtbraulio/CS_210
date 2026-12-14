@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CornerGrocer.vcxproj" Id="12932a42-cb93-4131-befa-a39f66a639f1" />
+</Solution>
